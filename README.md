@@ -56,5 +56,5 @@
 </p>
 
 <p align="center">
-  Let's build something awesome together.
+  Let's build something amazing together.
 </p>
